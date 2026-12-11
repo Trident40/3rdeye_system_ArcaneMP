@@ -1,0 +1,55 @@
+{
+  "name": "arcane-target",
+  "version": "1.0.0",
+  "author": "",
+  "description": "Third-eye targeting for ArcaneMP: hold a key, aim at players, NPCs, beasts, objects or zones, pick an option. Other resources register options through exports.",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "build": "node build.mjs",
+    "typecheck": "tsc -p tsconfig.server.json && tsc -p tsconfig.client.json",
+    "test": "node --test test/*.test.mjs"
+  },
+  "devDependencies": {
+    "@hogwartsmp/types": "1.17.4",
+    "@types/node": "^22.0.0",
+    "esbuild": "^0.25.0",
+    "typescript": "^5.9.0"
+  },
+  "mafiahub": {
+    "serverScripts": [
+      "dist/server.js"
+    ],
+    "clientScripts": [
+      "dist/client.js"
+    ],
+    "files": [
+      "dist/client.js",
+      "ui/**"
+    ],
+    "exports": [
+      "add",
+      "addGlobalPlayer",
+      "addGlobalNpc",
+      "addGlobalBeast",
+      "addGlobalObject",
+      "addGlobalCharacter",
+      "addEntity",
+      "addModel",
+      "addLevelObject",
+      "addSphereZone",
+      "addBoxZone",
+      "remove",
+      "removeOption",
+      "removeResource",
+      "setPlayerEnabled",
+      "list",
+      "addLocal",
+      "removeLocal",
+      "setEnabled",
+      "isActive",
+      "close"
+    ],
+    "errorBehavior": "continue"
+  }
+}

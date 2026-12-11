@@ -1,0 +1,32 @@
+:root {
+  --eye: rgba(235, 228, 210, 0.85);
+  --active: #7fd6ff;
+  --text: #f3ecdc;
+  --bg: rgba(18, 16, 24, 0.82);
+  --accent: #c9a45c;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 100%; height: 100%; overflow: hidden; background: transparent; user-select: none;
+  font-family: "Segoe UI", system-ui, sans-serif; font-size: 15px; color: var(--text); }
+.hidden { display: none !important; }
+
+#eye { position: fixed; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 44px; height: 44px;
+  filter: drop-shadow(0 0 3px rgba(0,0,0,0.7)); pointer-events: none; }
+#eye .lid { fill: none; stroke: var(--eye); stroke-width: 4; transition: stroke 120ms; }
+#eye .iris { fill: none; stroke: var(--eye); stroke-width: 3.5; transition: stroke 120ms; }
+#eye .pupil { fill: var(--eye); transition: fill 120ms; }
+#root.has-target #eye .lid, #root.has-target #eye .iris { stroke: var(--active); }
+#root.has-target #eye .pupil { fill: var(--active); }
+
+#options { position: fixed; left: calc(50% + 38px); top: 50%; transform: translateY(-50%); list-style: none;
+  display: flex; flex-direction: column; gap: 4px; min-width: 190px; max-width: 340px; }
+#options li { display: flex; align-items: center; gap: 10px; padding: 7px 14px 7px 10px; background: var(--bg);
+  border-left: 3px solid transparent; border-radius: 3px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+  text-shadow: 0 1px 2px rgba(0,0,0,0.8); }
+#options .icon { width: 20px; height: 20px; flex: none; display: grid; place-items: center; color: var(--accent); font-size: 15px; }
+#options .icon img { width: 20px; height: 20px; object-fit: contain; }
+#options .label { overflow: hidden; text-overflow: ellipsis; }
+
+#root.menu #options li { cursor: pointer; }
+#root.menu #options li:hover, #root.menu #options li.focus { border-left-color: var(--accent); background: rgba(40, 34, 50, 0.92); }
+#root:not(.menu) #options li { opacity: 0.9; }

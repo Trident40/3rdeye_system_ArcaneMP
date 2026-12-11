@@ -1,0 +1,5 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": { "types": ["node", "@hogwartsmp/types/server"] },
+  "include": ["src/server/**/*.ts", "src/shared/**/*.ts", "types/**/*.d.ts"]
+}

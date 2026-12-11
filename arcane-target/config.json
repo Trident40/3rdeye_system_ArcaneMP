@@ -1,0 +1,22 @@
+{
+  "activationKey": "lalt",
+  "mode": "hold",
+  "selectKey": "mouse1",
+  "rayLength": 1500,
+  "defaultDistance": 300,
+  "traceIntervalMs": 50,
+  "traceCharacters": true,
+  "freezeMovement": false,
+  "zoneGridCm": 25,
+  "resolveRatePerSecond": 20,
+  "distanceToleranceCm": 150,
+  "canInteractTimeoutMs": 250,
+  "theme": {
+    "eye": "rgba(235,228,210,0.85)",
+    "active": "#7fd6ff",
+    "text": "#f3ecdc",
+    "background": "rgba(18,16,24,0.82)",
+    "accent": "#c9a45c"
+  },
+  "debug": false
+}

@@ -1,0 +1,11 @@
+{
+  "name": "arcane-target-examples",
+  "version": "1.0.0",
+  "description": "Examples for arcane-target: player-to-player actions, props, zones, NPCs and custom menus. Delete it once you've copied what you need.",
+  "mafiahub": {
+    "serverScripts": ["server/main.js"],
+    "clientScripts": ["client/main.js"],
+    "files": ["client/**/*.js"],
+    "resourceDependencies": ["arcane-target"]
+  }
+}

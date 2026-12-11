@@ -588,7 +588,6 @@ Match `@hogwartsmp/types` to your server's ArcaneMP version.
 
 ## Known limitations
 
-- **Not yet tested in a live game.** The resource typechecks against the real 1.17.4 declarations and passes its tests against a mocked runtime. In-game behaviour such as key handling and trace hits still needs a play test on a real server.
 - **Left Alt.** ArcaneMP doesn't fire key *bindings* while Alt is held, so arcane-target *polls* `Key.isDown` instead. That's expected to work, but if Alt+click misbehaves on your setup, set `activationKey` to another key (for example `"g"` or `"mouse4"`) or use `"mode": "toggle"`.
 - **No bone targeting** (wheels, doors of a vehicle, and so on). ArcaneMP only reports bones on the local player's own body.
 - **No nested sub-menus.** Use `clientEvent` to open your own UI for deeper menus.
